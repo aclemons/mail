@@ -6,8 +6,8 @@ edition = "2021"
 [dependencies]
 imap = "=2.4.1"
 native-tls = "=0.2.18"
-aws-config = "=1.13.4"
-aws-sdk-s3 = "=1.159.0"
+aws-config = "=1.15.1"
+aws-sdk-s3 = "=1.168.0"
 tokio = { version = "=1.54.2", features = ["full"] }
 
 [profile.release]
