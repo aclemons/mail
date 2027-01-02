@@ -5,22 +5,18 @@ services:
     environment:
       - TZ=UTC
     ports:
-      - 4566:4566
+      - 127.0.0.1:4566:4566
   processor:
     image: mail/processor:latest
     build:
       context: .
       dockerfile: docker/processor/Dockerfile
     ports:
-      - 9001:8080
-    extra_hosts:
-      - localhost:host-gateway
+      - 127.0.0.1:9001:8080
   imapfilter:
     image: mail/imapfilter:latest
     build:
       context: .
       dockerfile: docker/imapfilter/Dockerfile
     ports:
-      - 9002:8080
-    extra_hosts:
-      - localhost:host-gateway
+      - 127.0.0.1:9002:8080
